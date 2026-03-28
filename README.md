@@ -15,10 +15,11 @@ Telegram bot that:
 npm install
 ```
 
-2. Create `.env` from the example and set your bot token and Telegram group ID:
+2. Create `.env` and set your bot token and Telegram group ID:
 
 ```bash
-cp .env.example .env
+BOT_TOKEN=your_telegram_bot_token_here
+GROUP_CHAT_ID=-1001234567890
 ```
 
 `GROUP_CHAT_ID` should be your target Telegram group or channel ID, usually in the form `-100...`.
